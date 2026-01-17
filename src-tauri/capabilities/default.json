@@ -1,0 +1,10 @@
+{
+  "identifier": "default",
+  "description": "Default capabilities for Blackboard app",
+  "windows": ["*"],
+  "permissions": [
+    "dialog:allow-save",
+    "fs:allow-write-file",
+    "fs:allow-read-file"
+  ]
+}
